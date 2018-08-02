@@ -1,4 +1,4 @@
-![Todos app](https://github.com/Geoffrey013/oc-p8-/tree/master/docs/screenshots/Todos.jpg)
+![Todos app](https://github.com/Geoffrey013/oc-p8-/blob/master/docs/screenshots/Todos.jpg)
 
 L’application “Todos” créée par Oscar Godson puis reprise par Christoph Burgmer met à disposition, pour l’utilisateur un système de tâches à effectuer, afin qu’il puisse améliorer son organisation personnelle.
 
