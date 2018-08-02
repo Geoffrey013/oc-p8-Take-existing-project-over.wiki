@@ -19,6 +19,7 @@ Ainsi notre Modèle va appliquer les demandes du Contrôleur sur le stockage, co
 
 ### Store.js
 | méthode | arguments | description |
+|---|---|---|
 | find | Query (object) Callback (function) | Si query = id retourne le todo correspondant. Si query = “completed” ou “active” retourne les todos correspondants. ex: {id:47} ou {completed: false} |
 | findAll | Callback (function) | retourne la liste des todos actuellement stockés |
 | save | updateData (object) Callback (function) id (number) | met à jour un todo avec le contenu updateData. Si aucun id n'est précisé un nouveau todo sera créé avec ce data |
