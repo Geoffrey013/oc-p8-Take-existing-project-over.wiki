@@ -1,5 +1,7 @@
 ## La Vue
 
+| méthode | arguments | description |
+|---|---|---|
 | bind | event (string) handler (function) | permet de déclarer l’ensemble des écouteurs d'événements (click, double-click…) et de les associer à la bonne méthode |
 | render | viewCmd (string) parameter (object) | exécute la commande passée en paramètre en appelant sa méthode privée correspondante . permet de mettre à jour le DOM en appelant la méthode passée en argument (viewCmd), avec ses nouveaux paramètres (parameter) |
 | _removeItem | id (number) | supprime un todo dans le DOM (vue) grâce à son id (li[data-id=id]) |
