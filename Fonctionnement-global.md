@@ -1,6 +1,6 @@
 Cette application repose sur le modèle MVC (Model, View, Controller) et n’utilise aucune librairie javaScript externe.
 
-Le pattern MVC permet de bien organiser son code source. Le but de MVC est justement de séparer la logique du code en trois parties que l'on retrouve dans des fichiers distincts.
+Le pattern MVC permet de bien organiser son code source, le but étant de séparer la logique du code en trois parties que l'on retrouve dans des fichiers distincts.
 
 - Modèle : cette partie gère les données de l’application. Son rôle est d'aller récupérer les informations « brutes » dans le local storage, de les organiser et de les assembler pour qu'elles puissent ensuite être traitées par le contrôleur.
 
