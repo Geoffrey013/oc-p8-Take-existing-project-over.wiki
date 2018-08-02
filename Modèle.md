@@ -7,8 +7,8 @@ Notre stockage, store.js, va lui jouer son rôle de “base de données” en of
 Ainsi notre Modèle va appliquer les demandes du Contrôleur sur le stockage, comme créer une nouvelle tâche (Create), lire les tâches demandées (Read), mettre à jour la tâche demandée (Update) ou encore la supprimer (Delete). Il pourra aussi retourner le nombre de tâches présentes dans le stockage (getCount).
 
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| méthode | arguments | description |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
