@@ -7,6 +7,7 @@ Notre stockage, store.js, va lui jouer son rôle de “base de données” en of
 Ainsi notre Modèle va appliquer les demandes du Contrôleur sur le stockage, comme créer une nouvelle tâche (Create), lire les tâches demandées (Read), mettre à jour la tâche demandée (Update) ou encore la supprimer (Delete). Il pourra aussi retourner le nombre de tâches présentes dans le stockage (getCount).
 
 
+### Modele.js
 | méthode | arguments | description |
 |---|---|---|
 | create | title(string) Callback(function) | créer un todo avec un titre (ex: "Faire des pâtes") |
@@ -16,3 +17,10 @@ Ainsi notre Modèle va appliquer les demandes du Contrôleur sur le stockage, co
 | removeAll | Callback (function) | supprime tous les todos du stockage |
 | getCount | Callback (function) | retourne un objet avec le nombre de todos actifs, complétés, totaux, actuellement stockés |
 
+### Store.js
+| méthode | arguments | description |
+| find | Query (object) Callback (function) | Si query = id retourne le todo correspondant. Si query = “completed” ou “active” retourne les todos correspondants. ex: {id:47} ou {completed: false} |
+| findAll | Callback (function) | retourne la liste des todos actuellement stockés |
+| save | updateData (object) Callback (function) id (number) | met à jour un todo avec le contenu updateData. Si aucun id n'est précisé un nouveau todo sera créé avec ce data |
+| remove | id (number) Callback (function) | supprime le todo dont l’identifiant correspond à l’id donné en paramètre |
+| drop | Callback (function) | supprime le local storage pour en recréer un nouveau |
