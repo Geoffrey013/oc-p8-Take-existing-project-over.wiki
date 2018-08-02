@@ -9,4 +9,5 @@ Ainsi notre Modèle va appliquer les demandes du Contrôleur sur le stockage, co
 
 | méthode | arguments | description |
 |---|---|---|
-| create | Titre (string)  Callback (function) | créer un todo avec un titre (ex: "Faire des pâtes") |
+| create | Titre (string) 
+ Callback (function) | créer un todo avec un titre (ex: "Faire des pâtes") |
