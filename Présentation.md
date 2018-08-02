@@ -1,1 +1,1 @@
-![Todos app](docs/screenshots/Todos.jpg)
+![Todos app](https://github.com/Geoffrey013/oc-p8-/tree/master/docs/screenshots/Todos.jpg)
