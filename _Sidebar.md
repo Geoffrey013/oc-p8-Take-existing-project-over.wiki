@@ -6,7 +6,7 @@
 ### Architecture
 [- Fonctionnement global](https://github.com/Geoffrey013/oc-p8-/wiki/Fonctionnement-global)
 
-[- Le Modèle](https://github.com/Geoffrey013/oc-p8-/wiki/Module)
+[- Le Modèle](https://github.com/Geoffrey013/oc-p8-/wiki/Modèle)
 
 [- La Vue](https://github.com/Geoffrey013/oc-p8-/wiki/Vue)
 
