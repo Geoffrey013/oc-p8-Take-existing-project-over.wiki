@@ -1,1 +1,1 @@
-![Todos app](/docs/screenshots/Todos.jpg)
+![Todos app](docs/screenshots/Todos.jpg)
