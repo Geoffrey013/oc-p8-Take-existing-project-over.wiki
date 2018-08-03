@@ -4,7 +4,7 @@
 
 Il va transmettre ces instructions au Modèle (ajout du Todo, mise à jour s’il vient d’être complété etc..) qui mettra à jour le Store.
 
-Une fois le Store mis à jour, le Contrôleur va renvoyer les données mises à jour à la Vue, afin qu’elle puisse elle aussi ajuster le DOM.
+Une fois le Store mis à jour, le Contrôleur va renvoyer les données mises à jour à la Vue, afin qu’elle puisse ajuster le DOM.
 
 ### Controlleur.js
 | méthode | arguments | description |
