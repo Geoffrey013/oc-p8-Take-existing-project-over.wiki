@@ -5,7 +5,7 @@
 
 | setView | locationHash (string) | initialise la vue en fonction de locationHash (‘ ‘, active, completed) |
 | showAll | | récupère l’ensemble des todos via le Modèle (read) et demande leur affichage par la Vue (render, showEntries) |
-| showActive || récupère les todos actifs via le Modèle et demande leur affichage par la Vue |
+| showActive | | récupère les todos actifs via le Modèle et demande leur affichage par la Vue |
 | showCompleted || récupère les todos complétés via le Modèle et demande leur affichage par la Vue |
 | addItem | title (string) | demande au Modèle l'ajout d'un nouveau todo et de réinitialiser le champ de saisie à la Vue |
 | editItem | id (number) | demande au Model de récupérer le todo dont l’id est donné en argument et active le mode édition de la Vue (render, editItem) |
