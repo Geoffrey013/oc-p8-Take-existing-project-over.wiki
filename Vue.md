@@ -10,3 +10,7 @@
 | _elementComplete | id (number) completed (booleen) | selon le statut (terminé ou non) du todo, attribue un nom de class "completed" ou vide |
 | _editItem | id (number) title (string) | fait apparaitre un input à la place du todo afin de permettre la modification du titre par l'utilisateur |
 | _editItemDone | id (number) title (string) | remet un todo à son visuel de base (li) lorsque l'édition du titre est terminée (disparition de l’input) |
+| _itemId | element(object) | retourne l'id d'un élément du Dom depuis son attribut html “data-id” sous forme de nombre |
+| _bindItemEditDone | handler(function) | permet de déclarer l’évenement: quitte le mode édition si l'on clique en dehors de la zone de saisie |
+| _bindItemEditCancel | handler(function) | permet de déclarer l’évenement: quitte le mode édition si l'on appuie sur la touche echap |
+
