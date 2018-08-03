@@ -8,8 +8,7 @@
 | showCompleted || récupère les todos complétés via le Modèle et demande leur affichage par la Vue |
 | addItem | title (string) | demande au Modèle l'ajout d'un nouveau todo et de réinitialiser le champ de saisie à la Vue |
 | editItem | id (number) | demande au Model de récupérer le todo dont l’id est donné en argument et active le mode édition de la Vue (render, editItem) |
-| editItemSave | id (number) title (string) | appelée lorsque la modification apportée est validée (click hors de la zone de saisie, ou touche Entrer) elle demande au Modèle la mise à jour du todo correspondant et
-fait sortir la Vue du mode édition ( editItemDone, { id, title }) |
+| editItemSave | id (number) title (string) | appelée lorsque la modification apportée est validée (click hors de la zone de saisie, ou touche Entrer) elle demande au Modèle la mise à jour du todo correspondant et fait sortir la Vue du mode édition ( editItemDone, { id, title }) |
 | editItemCancel | id (number) | appelée lors de l’edition si l’utilisateur appuie sur Echap, elle demande au Model les infos du todo (read, id) (sans modification apportées) puis fait sortir la Vue du mode édition ( editItemDone, { todo }) |
 | removeItem | id (number) | demande au Modèle la suppression d'un todo |
 | removeCompletedItems | id (number) | demande au Modèle des todos complétés pour les supprimer (removeItem) |
