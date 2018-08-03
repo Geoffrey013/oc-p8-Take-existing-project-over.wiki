@@ -1,14 +1,13 @@
 Un audit du site a été réalisé grâce aux outils de développement de google chrome (onglet Network, Performance et Audit). Afin de bien mettre en évidence les différentes problématiques, le test sera simulé sur un CPU de faible performance.
 
 Résultats : 41/100
-Premier rendu : 3,54s
-application interactive pour l’utilisateur : 10s  =>  bien au-dessus de la fenêtre des 5s recommandées pour le confort utilisateur.
+- Premier rendu : 3,54s
+- application interactive pour l’utilisateur : 10s  =>  bien au-dessus de la fenêtre des 5s recommandées pour le confort utilisateur.
 
 L’utilisation de l’application et notamment lors des évènements, montre une certaine baisse des FPS, surtout via des supports utilisant de faibles CPU.
 Cet audit met en valeur plusieurs facteurs responsables de ce temps d’attente et donc une expérience utilisateur ralentie.
 
 1)  	Réduction du nombre de requête
-
 Lors du démarrage de l’application, nous apercevons un très grand nombre de requêtes, aussi bien de script, que d’images etc… La réduction de ce nombre est donc à envisager pour réduire ce temps de chargement.
 Il serait alors intéressant de regrouper les scripts javascript dans une seul fichier bundle.js qui sera minifié et uglifié. Il en est de même pour les fichiers CSS, à rassembler dans un fichier unique minifié et uglifié. De plus il serait préférable de compresser ces différents fichiers pour minimiser leur poids sur le réseau.
 De plus, un certain nombre de requêtes sont effectuées pour récupérer des images png (top_new_window.png, info.png, top_sync.png…). Des formats d’images mieux adaptées serait une première solution (jpeg 2000 etc..) et offrirait une meilleure compression et donc des téléchargements plus rapides.
