@@ -8,6 +8,7 @@ L’utilisation de l’application et notamment lors des évènements, montre un
 Cet audit met en valeur plusieurs facteurs responsables de ce temps d’attente et donc une expérience utilisateur ralentie.
 
 1)  	Réduction du nombre de requête
+
 Lors du démarrage de l’application, nous apercevons un très grand nombre de requêtes, aussi bien de script, que d’images etc… La réduction de ce nombre est donc à envisager pour réduire ce temps de chargement.
 Il serait alors intéressant de regrouper les scripts javascript dans une seul fichier bundle.js qui sera minifié et uglifié. Il en est de même pour les fichiers CSS, à rassembler dans un fichier unique minifié et uglifié. De plus il serait préférable de compresser ces différents fichiers pour minimiser leur poids sur le réseau.
 De plus, un certain nombre de requêtes sont effectuées pour récupérer des images png (top_new_window.png, info.png, top_sync.png…). Des formats d’images mieux adaptées serait une première solution (jpeg 2000 etc..) et offrirait une meilleure compression et donc des téléchargements plus rapides.
@@ -24,7 +25,6 @@ Cependant nous apercevons que certains ne possèdent pas cet attribut, notamment
 L’utilisation d’iframe pourrait provoquer des problèmes de compatibilité avec certains navigateurs. Afin d’éviter tout désagrément il serait préférable d’envisager la solution javaScript, simple lien cliquable et script asynchrone bien plus léger, qui sera supportée par l’ensemble des navigateurs populaires.
  
 4)  	Utilisation de la librairie jQuery
-
 
 L’application utilise des librairies permettant d'interagir avec le DOM comme jQuery ou jQuery UI. On peut d'un part noter que le poids du fichier jQuery UI n'est pas optimisé (non minifié). D'autre part, nous avons également remarqué un pic d’activité assez long du CPU lors de simples événements de type click (todo done), qui pourrait provoquer une baisse des FPS et donc de fluidité pour l’utilisateur. 
 Cet effet est encore plus visible lorsque le support de navigation possède un CPU avec une faible capacité (smartphones).
