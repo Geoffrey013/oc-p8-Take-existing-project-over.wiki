@@ -9,7 +9,7 @@ Le pattern MVC permet de bien organiser son code source, le but étant de sépar
 - Contrôleur : cette partie gère la logique du code qui prend des décisions. C'est en quelque sorte l'intermédiaire entre le modèle et la vue : le contrôleur va demander au modèle les données, les analyser, prendre des décisions et renvoyer ces données à afficher à la vue.
 
 
-![Modèle MVC](https://github.com/Geoffrey013/oc-p8-/blob/master/docs/screenshots/mvc-model.jpg)
+![Modèle MVC](https://github.com/Geoffrey013/oc-p8-Take-existing-project-over/blob/master/docs/screenshots/mvc-model.jpg)
 
 L'ensemble des méthodes de ces fichiers est initialisé par "app.js" qui, à sa création, génère une instance de chaque. On peut également constater que le code respectif de ces fichier est englobé dans une fonction anonyme appelée immédiatement. Le grand avantage de ceci étant de s'assurer que les méthodes concernées ne seront pas globales et ne pourront pas être appelées de "n'importe où" sur la page.
 
