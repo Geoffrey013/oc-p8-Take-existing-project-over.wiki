@@ -13,4 +13,5 @@ Le pattern MVC permet de bien organiser son code source, le but étant de sépar
 
 L'ensemble des méthodes de ces fichiers est initialisé par "app.js" qui, à sa création, génère une instance de chaque. On peut également constater que le code respectif de ces fichier est englobé dans une fonction anonyme appelée immédiatement. Le grand avantage de ceci étant de s'assurer que les méthodes concernées ne seront pas globales et ne pourront pas être appelées de "n'importe où" sur la page.
 
+### Helpers
 De plus, un fichier Helpers est utilisé pour déclarer un ensemble de méthodes globales utiles et récurrentes, comme $parent pour trouver le parent d’un élément, des fonctions de gestion d'événements $on, $delegate… ou encore des sélecteurs $qs, $qsa...
