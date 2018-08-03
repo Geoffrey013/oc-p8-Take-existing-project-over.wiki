@@ -2,7 +2,6 @@
 
 | méthode | arguments | description |
 |---|---|---|
-
 | setView | locationHash (string) | initialise la vue en fonction de locationHash (‘ ‘, active, completed) |
 | showAll | | récupère l’ensemble des todos via le Modèle (read) et demande leur affichage par la Vue (render, showEntries) |
 | showActive | | récupère les todos actifs via le Modèle et demande leur affichage par la Vue |
