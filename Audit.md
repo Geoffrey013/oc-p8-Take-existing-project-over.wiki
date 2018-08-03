@@ -7,7 +7,7 @@ Résultats : 41/100
 L’utilisation de l’application et notamment lors des évènements, montre une certaine baisse des FPS, surtout via des supports utilisant de faibles CPU.
 Cet audit met en valeur plusieurs facteurs responsables de ce temps d’attente et donc une expérience utilisateur ralentie.
 
-### 1) Réduction du nombre de requête
+### 1) Réduction du nombre de requêtes
 
 Lors du démarrage de l’application, nous apercevons un très grand nombre de requêtes, aussi bien de script, que d’images etc… La réduction de ce nombre est donc à envisager pour réduire ce temps de chargement.
 Il serait alors intéressant de regrouper les scripts javascript dans une seul fichier bundle.js qui sera minifié et uglifié. Il en est de même pour les fichiers CSS, à rassembler dans un fichier unique minifié et uglifié. De plus il serait préférable de compresser ces différents fichiers pour minimiser leur poids sur le réseau.
@@ -15,8 +15,7 @@ De plus, un certain nombre de requêtes sont effectuées pour récupérer des im
 L’utilisation d’un CDN (content delivery network) pour stocker ces fichiers permettrait un gain de temps lors des requêtes, les serveurs étant optimiser pour.
 D’autre part, la mise en place d’un « SPRITE » qui regrouperait l’ensemble des images dans un seul fichier permettrait d’effectuer une unique requête et de les exploiter via le background-position.
 
-### 2) Requêtes dans l’entête du sites, synchrones
-
+### 2) Requêtes dans l’entête du site
 Le site possède de nombreux scripts présents dans l’entête. L’attribut « async » sur la plupart permettra leur exécution uniquement lorsqu’ils seront téléchargés (fonctionnement asynchrone) afin de ne pas bloquer le rendu HTML pendant ce temps.
 Cependant nous apercevons que certains ne possèdent pas cet attribut, notamment les pubs google, les boutons réseaux sociaux, qui entraînent donc une mise en attente du moteur HTML/CSS lors de leur chargement.
 
