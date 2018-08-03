@@ -14,3 +14,10 @@
 | _bindItemEditDone | handler(function) | permet de déclarer l’évenement: quitte le mode édition si l'on clique en dehors de la zone de saisie |
 | _bindItemEditCancel | handler(function) | permet de déclarer l’évenement: quitte le mode édition si l'on appuie sur la touche echap |
 
+### template.js
+| méthode | arguments | description |
+|---|---|---|
+| show | data (object) | retourne un ensemble d'éléments HTML sous forme de chaîne de caractères, les balises sont complétées avec le data passé en paramètre (titre, nom de classe...) |
+| itemCounter | activeTodos (number) | retourne la chaîne de caractères "x item(s) left" en conjuguant "item" correctement selon le nombre de todos actifs |
+| clearCompletedButton | completedTodos (number) | retourne une chaîne de caractères pour le bouton de suppression de todos terminés. Selon le cas (si nous avons des todos complets), la chaîne est soit vide soit contient le texte "clear completed" |
+
