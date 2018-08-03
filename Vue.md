@@ -6,7 +6,7 @@ De plus la Vue, en association avec le fichier “Template.js”, elle va permet
 “render” va donc regrouper l'ensemble des méthodes visant à manipuler le visuel de la page, montrer le contenu (showEntries), suppression (removeItem), barrer une tâche completée avec l’affichage du bouton “complété” (elementCompleted)
 
 "Templates.js" va à la demande de la Vue, générer le code HTML qui sera ensuite ajouté à la page.
-En partant d'un modèle de base (defaultTemplate), ensemble de balises “li” et “div”, représentant un Todo dans le DOM,  "Templates.js" va mettre à jour ses informations avec les données reçues par la Vue (titre du todo, est-il complété ou pas...) et va retourner un morceau de DOM sous forme de chaîne de caractères correspondant à la liste actuelle.
+En partant d'un modèle de base (defaultTemplate), ensemble de balises “li” et “div” représentant un Todo dans le DOM,  "Templates.js" va mettre à jour ses informations avec les données reçues par la Vue (titre du todo, est-il complété ou pas...).  Ensuite il va retourner un morceau de DOM sous forme de chaîne de caractères correspondant à la liste actuelle.
 La Vue pourra ensuite mettre à jour le DOM.
 
 ### View.js
