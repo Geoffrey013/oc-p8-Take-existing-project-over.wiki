@@ -13,7 +13,7 @@ La Vue pourra ensuite mettre à jour le DOM.
 | méthode | arguments | description |
 |---|---|---|
 | bind | event (string) handler (function) | permet de déclarer l’ensemble des écouteurs d'événements (click, double-click…) et de les associer à la bonne méthode |
-| render | viewCmd (string) parameter (object) | exécute la commande passée en paramètre en appelant sa méthode privée correspondante . permet de mettre à jour le DOM en appelant la méthode passée en argument (viewCmd), avec ses nouveaux paramètres (parameter) |
+| render | viewCmd (string) parameter (object) | exécute la commande passée en paramètre en appelant sa méthode privée correspondante. Permet de mettre à jour le DOM en appelant la méthode passée en argument (viewCmd), avec ses nouveaux paramètres (parameter) |
 | _removeItem | id (number) | supprime un todo dans le DOM (vue) grâce à son id (li[data-id=id]) |
 | _clearCompletedButton | completedCount (Number) visible (booleen) | rend visible ou non le bouton "clear completed" |
 | _setFilter | currentPage (string) | sélectionne les éléments du Dom selon le chemin actuel (tous, actifs uniquement, complétés uniquement) . met à jour le DOM en encadrant le filtre appliqué (All, Active ou Completed) en lui attribuant la class “selected” |
