@@ -2,9 +2,9 @@
 
 [Controlleur.js](https://github.com/Geoffrey013/oc-p8-Take-existing-project-over/blob/master/js/controller.js) va jouer le rôle du Contrôleur. Il servira d’intermédiaire entre le Modèle et la Vue. Il va permettre de prendre les décisions suite aux événements déclenchés par l’utilisateur, en bénéficiant des données liées au DOM (données de l’input, checkbox checked ou non...). 
 
-Il va transmettre ces instructions au Modèle (ajout du Todo, mise à jour s’il vient d’être complété etc..) qui mettra à jour le Store.
+Il va transmettre ces instructions au [Modele](https://github.com/Geoffrey013/oc-p8-Take-existing-project-over/blob/master/js/modele.js) (ajout du Todo, mise à jour s’il vient d’être complété etc..) qui mettra à jour le Store.
 
-Une fois le [Store](https://github.com/Geoffrey013/oc-p8-Take-existing-project-over/blob/master/js/store.js) mis à jour, le Contrôleur va renvoyer les données mises à jour à la Vue, afin qu’elle puisse ajuster le DOM.
+Une fois le [Store](https://github.com/Geoffrey013/oc-p8-Take-existing-project-over/blob/master/js/store.js) mis à jour, le Contrôleur va renvoyer les données mises à jour à la [Vue](https://github.com/Geoffrey013/oc-p8-Take-existing-project-over/blob/master/js/view.js), afin qu’elle puisse ajuster le DOM.
 
 ### [Controlleur.js](https://github.com/Geoffrey013/oc-p8-Take-existing-project-over/blob/master/js/controller.js)
 | méthode | arguments | description |
