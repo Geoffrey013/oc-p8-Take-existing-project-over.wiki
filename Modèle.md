@@ -11,17 +11,17 @@ Ainsi notre Modèle va appliquer les demandes du Contrôleur sur le stockage, co
 | méthode | arguments | description |
 |---|---|---|
 | create | title(string)<br>Callback(function) | créer un todo avec un titre (ex: "Faire des pâtes") |
-| read | Query(string, number, object)<br>Callback (function) | retourne un todo grâce à son id . retourne tous les todos existants si pas d’arguments |
-| update | id (number)<br> data (object)<br> Callback (function) | met à jour un todos grâce à son id, et les données à mettre à jour |
-| remove | id (number)<br> Callback (function) | supprime un todo grâce à son id |
-| removeAll | Callback (function) | supprime tous les todos du stockage |
-| getCount | Callback (function) | retourne un objet avec le nombre de todos actifs, complétés, totaux, actuellement stockés |
+| read | Query(string, number, object)<br>Callback(function) | retourne un todo grâce à son id . retourne tous les todos existants si pas d’arguments |
+| update | id(number)<br> data(object)<br> Callback(function) | met à jour un todos grâce à son id, et les données à mettre à jour |
+| remove | id(number)<br> Callback(function) | supprime un todo grâce à son id |
+| removeAll | Callback(function) | supprime tous les todos du stockage |
+| getCount | Callback(function) | retourne un objet avec le nombre de todos actifs, complétés, totaux, actuellement stockés |
 
 ### [Store.js](https://github.com/Geoffrey013/oc-p8-Take-existing-project-over/blob/master/js/store.js)
 | méthode | arguments | description |
 |---|---|---|
-| find | Query (object)<br> Callback (function) | Si query = id retourne le todo correspondant. Si query = “completed” ou “active” retourne les todos correspondants. ex: {id:47} ou {completed: false} |
-| findAll | Callback (function) | retourne la liste des todos actuellement stockés |
-| save | updateData (object)<br> Callback (function) id (number) | met à jour un todo avec le contenu updateData. Si aucun id n'est précisé un nouveau todo sera créé avec ce data |
-| remove | id (number)<br> Callback (function) | supprime le todo dont l’identifiant correspond à l’id donné en paramètre |
-| drop | Callback (function) | supprime le local storage pour en recréer un nouveau |
+| find | Query (object)<br> Callback(function) | Si query = id retourne le todo correspondant. Si query = “completed” ou “active” retourne les todos correspondants. ex: {id:47} ou {completed: false} |
+| findAll | Callback(function) | retourne la liste des todos actuellement stockés |
+| save | updateData(object)<br> Callback(function) id(number) | met à jour un todo avec le contenu updateData. Si aucun id n'est précisé un nouveau todo sera créé avec ce data |
+| remove | id(number)<br> Callback(function) | supprime le todo dont l’identifiant correspond à l’id donné en paramètre |
+| drop | Callback(function) | supprime le local storage pour en recréer un nouveau |
