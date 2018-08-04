@@ -10,7 +10,7 @@ Une fois le [Store](https://github.com/Geoffrey013/oc-p8-Take-existing-project-o
 | méthode | arguments | description |
 |---|---|---|
 | setView | locationHash (string) | initialise la vue en fonction de locationHash (`‘ ‘`, `active`, `completed`) |
-| showAll | | récupère l’ensemble des todos via le Modèle (read) et demande leur affichage par la Vue (render, showEntries) |
+| showAll | | récupère l’ensemble des todos via le Modèle (read) et demande leur affichage par la Vue (`render`, `showEntries`) |
 | showActive | | récupère les todos actifs via le Modèle et demande leur affichage par la Vue |
 | showCompleted || récupère les todos complétés via le Modèle et demande leur affichage par la Vue |
 | addItem | title (string) | demande au Modèle l'ajout d'un nouveau todo et de réinitialiser le champ de saisie à la Vue |
