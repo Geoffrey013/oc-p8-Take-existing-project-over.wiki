@@ -10,7 +10,7 @@ Ainsi notre Modèle va appliquer les demandes du Contrôleur sur le stockage, co
 ### [Modele.js](https://github.com/Geoffrey013/oc-p8-Take-existing-project-over/blob/master/js/model.js)
 | méthode | arguments | description |
 |---|---|---|
-| create | title(string)<br>Callback(function) | créer un todo avec un titre (ex: "Faire des pâtes") |
+| create | title(string)<br>Callback(function) | créer un todo avec un titre (ex: "Appeler mamie pour son anniversaire") |
 | read | Query(string, number, object)<br>Callback(function) | retourne un todo grâce à son id . retourne tous les todos existants si pas d’arguments |
 | update | id(number)<br> data(object)<br> Callback(function) | met à jour un todos grâce à son id, et les données à mettre à jour |
 | remove | id(number)<br> Callback(function) | supprime un todo grâce à son id |
