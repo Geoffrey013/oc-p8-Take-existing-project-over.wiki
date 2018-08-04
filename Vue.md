@@ -17,7 +17,7 @@ La Vue pourra ensuite mettre à jour le DOM.
 | _removeItem | id(number) | supprime un todo dans le DOM (vue) grâce à son id (`li[data-id=id]`) |
 | _clearCompletedButton | completedCount(Number)<br> visible(booleen) | rend visible ou non le bouton "clear completed" |
 | _setFilter | currentPage(string) | sélectionne les éléments du Dom selon le chemin actuel (tous, actifs uniquement, complétés uniquement).<br> Met à jour le DOM en encadrant le filtre appliqué (All, Active ou Completed) en lui attribuant la class “selected” |
-| _elementComplete | id(number)<br> completed(booleen) | selon le statut (terminé ou non) du todo, attribue un nom de class "completed" ou vide |
+| _elementComplete | id(number)<br> completed(boolean) | selon le statut (terminé ou non) du todo, attribue un nom de class "completed" ou vide |
 | _editItem | id(number)<br> title(string) | fait apparaitre un input à la place du todo afin de permettre la modification du titre par l'utilisateur |
 | _editItemDone | id(number)<br> title(string) | remet un todo à son visuel de base (li) lorsque l'édition du titre est terminée (disparition de l’input) |
 | _itemId | element(object) | retourne l'id d'un élément du Dom depuis son attribut html “data-id” sous forme de nombre |
