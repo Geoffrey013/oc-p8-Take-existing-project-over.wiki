@@ -7,9 +7,8 @@ Dans cette application, un ensemble de tests à été mis en place avec l'outil 
 ### Exemple de test
 
 
-`describe('routing', function ()` {<br>
-     `it('should show completed entries', function () {`
-            
+`describe('routing', function () {`<br>
+     `it('should show completed entries', function () {
             var completedTodo = {title: 'my todo', completed: true};
 
             setUpModel([completedTodo]);
@@ -19,7 +18,7 @@ Dans cette application, un ensemble de tests à été mis en place avec l'outil 
             expect(model.read).toHaveBeenCalledWith({completed: true}, jasmine.any(Function));
 
             expect(view.render).toHaveBeenCalledWith('showEntries', [completedTodo]);
-     `});`<br>
+     });`<br>
 `});`
 
 
