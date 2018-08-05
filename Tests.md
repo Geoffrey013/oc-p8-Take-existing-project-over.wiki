@@ -7,8 +7,9 @@ Dans cette application, un ensemble de tests à été mis en place grâce à l'o
 ### Exemple de test
 `
 it('should show completed entries', function () {
-            // TODO: write test
+            
             var completedTodo = {title: 'my todo', completed: true};
+
             setUpModel([completedTodo]);
 
             subject.setView('#/completed');
