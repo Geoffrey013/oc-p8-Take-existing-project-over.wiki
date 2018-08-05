@@ -17,8 +17,8 @@ Dans cette application, un ensemble de tests à été mis en place grâce à l'o
             expect(model.read).toHaveBeenCalledWith({completed: true}, jasmine.any(Function));
 
             expect(view.render).toHaveBeenCalledWith('showEntries', [completedTodo]);
-        });
+        });`
 
-`
+
 
 
