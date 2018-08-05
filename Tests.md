@@ -6,7 +6,7 @@ Dans cette application, un ensemble de tests à été mis en place avec l'outil 
 
 ### Exemple de test
 
-`
+```
 
 describe('routing', function () {
 
@@ -24,7 +24,7 @@ describe('routing', function () {
      });
 });
 
-`
+```
 
 
 Dans cet exemple, la fonctionnalité "routing" est testée et notamment celle qui "devrait afficher les entrées 'complètes'". Un todo complété existant et un passage sur le filtre 'complété' sont simulés. Afin que le test soit une réussite, les méthodes `read` du Modele et `render` de la Vue sont espionnées afin de savoir s'il elle ont été appelées et avec le bon paramètre. (`expect`, `toHaveBeenCalledWith`)
