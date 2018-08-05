@@ -22,6 +22,6 @@ Dans cette application, un ensemble de tests à été mis en place avec l'outil 
       });
 });`
 
-Dans cet exemple, la fonctionnalité "routing" est testée et notamment celle qui "devrait afficher les entrées 'complètes'". Une simulation d'un todo complété existant et d'un passage sur le filtre 'complété' sont simulés. Afin que le test soit une réussite, les méthode `read` du Modele et `render` de la Vue sont espionnées afin de savoir s'il elle ont été appelées et avec le bon paramètre. (`expect`, `toHaveBeenCalledWith`
+Dans cet exemple, la fonctionnalité "routing" est testée et notamment celle qui "devrait afficher les entrées 'complètes'". Une simulation d'un todo complété existant et d'un passage sur le filtre 'complété' sont simulés. Afin que le test soit une réussite, les méthode `read` du Modele et `render` de la Vue sont espionnées afin de savoir s'il elle ont été appelées et avec le bon paramètre. (`expect`, `toHaveBeenCalledWith`)
 
 
