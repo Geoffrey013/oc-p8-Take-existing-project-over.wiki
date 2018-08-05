@@ -7,7 +7,7 @@ Dans cette application, un ensemble de tests à été mis en place avec l'outil 
 ### Exemple de test
 
 
-`describe('routing', function () {`<br>
+`describe('routing', function () {
      `it('should show completed entries', function () {
             var completedTodo = {title: 'my todo', completed: true};
 
