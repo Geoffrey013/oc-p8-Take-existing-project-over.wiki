@@ -5,8 +5,8 @@ Afin d'assurer sereinement les évolutions de l'application, des tests ont été
 Dans cette application, un ensemble de tests à été mis en place grâce à l'outil "Jasmine". Cet outil va permettre d'espionner les différentes fonctionnalités de l'application et de s'assurer qu'elles répondent bien au attentes
 
 ### Exemple de test
-`
-it('should show completed entries', function () {
+
+`it('should show completed entries', function () {
             
             var completedTodo = {title: 'my todo', completed: true};
 
