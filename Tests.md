@@ -8,7 +8,6 @@ Dans cette application, un ensemble de tests à été mis en place avec l'outil 
 
 
 describe('routing', function () {
-
      it('should show completed entries', function () {
             
             var completedTodo = {title: 'my todo', completed: true};
