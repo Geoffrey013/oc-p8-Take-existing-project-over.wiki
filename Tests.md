@@ -6,9 +6,9 @@ Dans cette application, un ensemble de tests à été mis en place grâce à l'o
 
 ### Exemple de test
 
-`it('should show completed entries', function () {
+`it('should show completed entries', function () {`
             
-            var completedTodo = {title: 'my todo', completed: true};
+            `var completedTodo = {title: 'my todo', completed: true};
 
             setUpModel([completedTodo]);
 
