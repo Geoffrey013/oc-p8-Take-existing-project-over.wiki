@@ -1,6 +1,6 @@
 ## La Vue
 
-Le fichier View.js va jouer le rôle de la Vue. Elle va dans un premier temps, via sa méthode “bind”, permettre de déclarer l’ensemble des écouteurs d’événements, et de récupérer les données de certains éléments du DOM (`$newTodo = qs('.new-todo')`). Cela va notamment permettre au Contrôleur d’associer ses propres méthodes aux bons événements et avec les bonnes données.
+Le fichier View.js va jouer le rôle de la Vue. Elle va dans un premier temps, via sa méthode `bind`, permettre de déclarer l’ensemble des écouteurs d’événements, et de récupérer les données de certains éléments du DOM (`$newTodo = qs('.new-todo')`). Cela va notamment permettre au Contrôleur d’associer ses propres méthodes aux bons événements et avec les bonnes données.
 
 De plus la Vue, en association avec le fichier [template.js](https://github.com/Geoffrey013/oc-p8-Take-existing-project-over/blob/master/js/template.js), elle va permettre de gérer l’apparence de la page, de mettre à jour le DOM, notamment depuis sa méthode `render` qui prendra en paramètre les données mises à jour provenant du Modèle à la demande du Contrôleur.
 `render` va donc regrouper l'ensemble des méthodes visant à manipuler le visuel de la page, montrer le contenu (showEntries), suppression (removeItem), barrer une tâche completée avec l’affichage du bouton “complété” (elementCompleted)
